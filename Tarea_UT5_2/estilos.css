@@ -1,0 +1,145 @@
+/* Para el body */
+body {
+
+  /* 
+    Tipografías con serifa:
+    Times New Roman como principal,
+    Georgia, Garamond y serif como 
+    alternativas, respectivamente
+  */
+  font-family: "Times New Roman", Georgia, Garamond, serif;
+}
+
+/* Para el h1 */
+h1 {
+
+  /* 
+    Tamaño de fuente
+    Escala 2,5 veces el 
+    tamaño de la fuente 
+    del elemento padre 
+  */
+  font-size: 2.5em;
+
+  /* 
+    Separación externa 
+    en los cuatro lados 
+    proporcional al tamaño 
+    de la fuente del h1 
+  */
+  margin: 1em;
+
+  /* Texto alineado a la izquierda */
+  text-align: left;
+}
+
+/* Subtítulo de cada bicicleta */
+h2 {
+
+  /* 
+    Tamaño de fuente
+    Escala 1,2 veces el 
+    tamaño de la fuente 
+    del elemento padre 
+  */
+  font-size: 1.2em;
+
+  /* Texto centrado dentro del padre */
+  text-align: center;
+
+  /* 
+    Separación inferior 
+    con elementos externos 
+  */
+  margin-bottom: 0.5em;
+}
+
+/* Contenedor principal */
+#bicicletas {
+
+  /* Activamos un contenedor Flexbox */
+  display: flex;
+
+  /* 
+    Cuando no haya espacio,
+    las tarjetas saltarán
+    a la siguiente fila 
+  */
+  flex-wrap: wrap;
+
+  /* 
+    Alinea todos los elementos
+    al inicio (izquierda)
+  */
+  justify-content: flex-start;
+
+  /* 
+    Espacio uniforme entre 
+    tarjetas por cada lado
+  */
+  gap: 1.5em;
+
+  /* Separación interna del contenedor */
+  padding: 1em;
+}
+
+/* Tarjeta para cada bicicleta */
+.bicicleta {
+
+  /* Ancho fijo de 350 píxeles */
+  width: 350px;
+
+  /* Separación interna */
+  padding: 1em;
+
+  /* Texto centrado */
+  text-align: center;
+}
+
+/* Nombre, descripción y precio */
+.nombre,
+.descripcion,
+.precio {
+
+  /* 
+    Separación inferior mínima
+    para que los textos queden
+    casi pegados entre sí
+  */
+  margin-bottom: 0.1em;
+}
+
+/* Nombre */
+.nombre {
+
+  /* Texto en negrita */
+  font-weight: bold;
+}
+
+/* Descripción */
+.descripcion {
+
+  /* Texto en cursiva */
+  font-style: italic;
+}
+
+/* Imagen */
+.imagen {
+
+  /* 
+    La imagen ocupa
+    el 100% del ancho
+    disponible de la tarjeta
+  */
+  width: 100%;
+
+  /* Altura fija de 220px */
+  height: 220px;
+
+  /* 
+    Rellena el cuadro 
+    recortando la imagen
+    si fuera necesario
+  */
+  object-fit: cover;
+}

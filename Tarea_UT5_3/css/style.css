@@ -1,0 +1,238 @@
+/* Para el contenedor que lo tiene todo */
+.contenedor-general {
+
+  /* Centrado horizontal */
+  margin: 0 auto;
+
+  /* Ancho máximo */
+  max-width: 800px;
+
+  /* Separación interna */
+  padding: 1em;
+
+  /* Color de fondo #f9f9f9 */
+  background-color: #f9f9f9;
+
+  /* Bordes redondeados de 10 píxeles por cada lado */
+  border-radius: 10px;
+
+  /* Sombra  */
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Para el párrafo de mensajes */
+#mensajePermanente {
+
+  /* Ocupa toda la fila */
+  flex-basis: 100%;
+
+  /* Texto centrado */
+  text-align: center;
+
+  /* Texto en negrita */
+  font-weight: bold;
+
+  /* Color de fuente roja */
+  color: red;
+
+  /* Separación vertical */
+  margin: 1em 0;
+
+  /* 
+  Altura mínima para que siempre 
+  ocupe el espacio en el HTML 
+  */
+  min-height: 1.5em;
+
+}
+
+/* Para el contenedor que tiene todos los controles */
+#contenedor-controles {
+
+  /* Activamos un contenedor Flexbox */
+  display: flex;
+
+  /* 
+    Cuando no haya espacio,
+    los controles saltarán
+    a la siguiente fila 
+  */
+  flex-wrap: wrap;
+
+  /* 
+    Alinea todos los controles
+    al inicio (izquierda)
+      */
+  justify-content: flex-start;
+
+  /* 
+    Espacio uniforme entre 
+    los controles por cada 
+    lado
+   */
+  gap: 1em;
+
+  /* Separación interna del contenedor */
+  padding: 1em;
+}
+
+/* Para los inputs */
+input {
+
+  /* Bordes redondeados de 10 pixeles */
+  border-radius: 10px;
+
+  /* Bordes de 2 pixeles, sólido y de color black */
+  border: 2px solid black;
+
+  /* Fuente negrita */
+  font-weight: bold;
+
+  /* Ancho del input de 150 pixeles */
+  width: 150px;
+
+  /* Alto del input de 35 pixeles */
+  height: 35px;
+
+  /* Tamaño de fuente de 15 pixeles */
+  font-size: 15px;
+
+  /* Color de fondo claro */
+  background-color: aliceblue;
+
+  /* Texto interior alineado a la izquierda */
+  text-align: left;
+}
+
+/* Efecto al clicar en los inputs */
+input:focus {
+  /* Sin borde azul por defecto */
+  outline: none;
+
+  /* Bordes de color azul */
+  border: 2px solid blue;
+
+  /* Efecto sombra azul */
+  box-shadow: 0 4px 8px rgba(0, 0, 255, 0.3);
+}
+
+/* Cuando haya un mensaje de error */
+.borde-rojo {
+  /* 
+  Ponemos el borde de color rojo y 
+  con !important nos aseguramos que
+  sobrescriba el borde anterior
+  */
+  border: 2px solid red !important;
+}
+
+/* Para los botones */
+button {
+  /* Bordes redondeados de 10 pixeles */
+  border-radius: 10px;
+
+  /* Bordes de 2 pixeles, sólido y de color black */
+  border: 2px solid black;
+
+  /* Fuente negrita */
+  font-weight: bold;
+
+  /* Ancho del botón igual que los inputs */
+  width: 100px;
+
+  /* Alto del botón de 38 pixeles */
+  height: 38px;
+
+  /* Tamaño de fuente de 20 pixeles */
+  font-size: 20px;
+
+  /* Color de fondo gris claro */
+  background-color: lightgrey;
+
+  /* Texto interior alineado en el centro */
+  text-align: center;
+
+  /* Cursor tipo puntero */
+  cursor: pointer;
+
+  /* Margen izquierdo para alinear con los inputs */
+  margin-left: 10px;
+}
+
+/* Cambio de color al pasar el cursor por encima del los botones */
+button:hover {
+  /* Color de fondo azul */
+  background-color: blue;
+
+  /* Color de fuente blanca */
+  color: white;
+
+  /* Bordes de 2 pixeles, sólido y de color azul oscuro */
+  border: 2px solid darkblue;
+
+  /* Efecto sombra */
+  box-shadow: 0 8px 12px rgba(0, 0, 0, 0.5);
+}
+
+
+/* Para la tabla */
+table {
+
+  /* Ocupe el 100% */
+  width: 100%;
+
+  /* Bordes colapsados */
+  border-collapse: collapse;
+
+  /* Separación externa */
+  margin-top: 1em;
+}
+
+/* Para las filas y celdas */
+th,
+td {
+
+  /* Borde de un píxel, sólido 
+     y de color #0066cc 
+  */
+  border: 1px solid #0066cc;
+
+  /* Separación interna */
+  padding: 10px;
+
+  /* Texto centrado */
+  text-align: center;
+
+  /* Texto en negrita */
+  font-weight: bold;
+}
+
+/* Encabezado de l atabla */
+thead {
+
+  /* Color de fondo #eef6ff */
+  background-color: #eef6ff;
+
+  /* Color del texto #003366 */
+  color: #003366;
+}
+
+/* Clase para mensajes de éxito (verde) */
+.mensaje-exito {
+
+  /* Color de fuente verde */
+  color: green !important;
+
+  /* Texto en negrita */
+  font-weight: bold;
+}
+
+/* Clase para mensajes de error (rojo) */
+.mensaje-error {
+
+  /* Color de fuente roja */
+  color: red !important;
+
+  /* Texto en negrita */
+  font-weight: bold;
+}

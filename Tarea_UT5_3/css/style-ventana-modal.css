@@ -1,0 +1,225 @@
+/* Para el título de confirmación de eliminar  */
+#titulo-modal {
+
+  /* Tamaño de fuente de 24 píxeles */
+  font-size: 24px;
+
+  /* Fuente en negrita */
+  font-weight: bold;
+
+  /* Color del texto #333*/
+  color: #333;
+  /*color: #000;*/
+
+  /* Texto centrado */
+  text-align: center;
+
+  /* Sin separación interna superior */
+  margin-top: 0;
+
+  /* Separación externa inferior */
+  margin-bottom: 1em;
+
+}
+
+/* Modal */
+.capa {
+
+  /* Oculto por defecto */
+  display: none;
+
+  /* Posición fija (toda la pantalla) */
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+
+  /* Fondo semi-transparente */
+  background-color: rgba(0, 0, 0, 0.5);
+
+  /* Por encima del contenido */
+  z-index: 1000;
+
+  /* Contenido centrado */
+  justify-content: center;
+
+  /* 
+  Elementos centrados (para que salga 
+  centrado el contenedor modal) 
+  */
+  align-items: center;
+}
+
+/* Para activar el modal*/
+.capa.activo {
+  /* Mostramos el modal usando flexbox */
+  display: flex;
+}
+
+/* Contenedor del contenido */
+.contenido {
+
+  /* Ancho máximo del modal */
+  max-width: 400px;
+
+  /* Texto centrado */
+  text-align: center;
+
+  /* Color de fondo blanco */
+  background-color: white;
+
+  /* Separación interna */
+  padding: 2em;
+
+  /* Bordes redondeados */
+  border-radius: 10px;
+
+  /* Sombra para dar profundidad */
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+
+}
+
+/* Párrafo del mensaje */
+.contenido p {
+
+  /* Tamaño de fuente */
+  font-size: 18px;
+
+  /* Color del texto */
+  color: #333;
+
+  /* Separación inferior */
+  margin-bottom: 1.5em;
+}
+
+/* Contenedor de los botones */
+.contenedor-botones {
+  /* Activamos flexbox */
+  display: flex;
+
+  /* Espacio entre botones */
+  gap: 1em;
+
+  /* Centramos los botones */
+  justify-content: center;
+}
+
+/* Botones */
+.boton {
+
+  /* Tamaño de fuente */
+  font-size: 16px;
+
+  /* Fuente en negrita */
+  font-weight: bold;
+
+  /* Ancho automático */
+  width: auto;
+
+  /* Separación interna */
+  padding: 10px 20px;
+
+  /* Cursor tipo puntero */
+  cursor: pointer;
+
+  /* Borde de 2 píxeles, sólido y negro */
+  border: 2px solid black;
+
+  /* Bordes redondeados */
+  border-radius: 10px;
+
+  /* Sin margen izquierdo (sobrescribe el de button) */
+  margin-left: 0;
+
+  /* Transición suave */
+  transition: all 0.3s;
+
+}
+
+/* Efecto cuando el botón tiene foco O tiene la clase con-foco */
+.boton:focus,
+.boton.con-foco {
+  /* Sin el borde azul por defecto del navegador */
+  outline: none;
+
+  color: black;
+
+  /* Borde azul muy visible */
+  border: 3px solid #0066ff;
+
+  /* Sombra azul con efecto de resplandor */
+  box-shadow: 0 0 0 4px rgba(0, 102, 255, 0.3),
+    0 0 20px rgba(0, 102, 255, 0.5);
+
+  /* Fondo ligeramente más claro */
+  background-color: #f0f8ff;
+
+  /* Escala un poco el botón */
+  transform: scale(1.08);
+
+  /* Transición suave */
+  transition: all 0.2s ease;
+}
+
+/* Botón de confirmar (eliminar persona) */
+.boton-confirmar {
+
+  /* Color de fuente blanco */
+  color: white;
+
+  /* Texto centrado */
+  text-align: center;
+
+  /* Color de fondo rojo */
+  background-color: #ff4444;
+
+  /* Color del borde rojo oscuro */
+  border-color: #cc0000;
+}
+
+/* Efecto hover del botón confirmar */
+.boton-confirmar:hover {
+
+  /* Color de fuente blanco */
+  color: white;
+
+  /* Color de fondo azul */
+  background-color: blue;
+
+  /* Bordes de 2 píxeles, sólido y de color azul oscuro */
+  border: 2px solid darkblue;
+
+  /* Efecto sombra */
+  box-shadow: 0 8px 12px rgba(0, 0, 0, 0.5);
+}
+
+/* Botón de cancelar (no eliminar persona) */
+.boton-cancelar {
+
+  /* Color de fuente negro */
+  color: black;
+
+  /* Texto centrado */
+  text-align: center;
+
+  /* Color de fondo gris claro */
+  background-color: lightgrey;
+
+}
+
+/* Efecto hover del botón cancelar */
+.boton-cancelar:hover {
+
+  /* Color de fuente blanco */
+  color: white;
+
+  /* Color de fondo azul */
+  background-color: blue;
+
+  /* Bordes de 2 píxeles, sólido y de color azul oscuro */
+  border: 2px solid darkblue;
+
+  /* Efecto sombra */
+  box-shadow: 0 8px 12px rgba(0, 0, 0, 0.5);
+}
